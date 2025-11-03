@@ -385,6 +385,17 @@ landscape:
             homepage_url: https://search.nixos.org
 
       - subcategory:
+        name: Usage patterns
+        items:
+          - item:
+            description: A Nix flake-parts usage pattern in which every Nix file is a flake-parts module
+            logo: dendritic.jpg
+            name: The dendritic pattern
+            project: community
+            repo_url: https://github.com/mightyiam/dendritic
+            homepage_url: https://github.com/mightyiam/dendritic
+
+      - subcategory:
         name: Videos
         items:
           - item:
