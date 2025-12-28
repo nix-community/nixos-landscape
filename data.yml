@@ -335,6 +335,11 @@ landscape:
             logo: nixos.webp
             name: Nix Pills
             homepage_url: https://nixos.org/guides/nix-pills/pr01
+          - item:
+            description: Nixcademy Blog — high quality Nix and NixOS guides and tutorials
+            logo: nixcademy.png
+            name: Nixcademy Blog
+            homepage_url: https://nixcademy.com/posts/
 
       - subcategory:
         name: Books
